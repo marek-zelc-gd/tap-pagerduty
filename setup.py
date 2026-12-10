@@ -40,10 +40,10 @@ setuptools.setup(
         'tap_pagerduty': ['schemas/*.json']
     },
     install_requires=[
-        'requests==2.22.0',
+        'requests>=2.31,<3',
         'singer-python==5.9.0',
         'backoff==1.8.0',
-        'rollbar==0.14.7'
+        'rollbar>=1.0,<2'
     ],
     python_requires='>=3.6',
     entry_points={
